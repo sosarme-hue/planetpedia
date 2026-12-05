@@ -786,3 +786,13 @@ h1, h2, h3 { line-height: 1.12; }
 .p-hero-grid > *, .p-hero-texto > *, .p-semana > *, .p-semana-extra > * { min-width: 0; }
 .p-semana, .p-semana a { overflow-wrap: anywhere; }
 @media (max-width: 960px) { .p-hero-grid { grid-template-columns: minmax(0, 1fr); } }
+
+/* Cursos oficiales de Claude y ChatGPT */
+.oficial { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; margin-top: 18px; display: grid; gap: 10px; }
+.oficial-cab { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.oficial-cab h2 { margin: 0; }
+.oficial-cab .boton { margin-left: auto; }
+.oficial .tarjeta { background: var(--bg, #fff); }
+.oficial .tarjeta h3 { font-size: 1rem; }
+.sub-oficial { margin: 10px 0 2px; font-size: 1rem; }
+@media (max-width: 560px) { .oficial { padding: 16px; } .oficial-cab .boton { margin-left: 0; } }
